@@ -1,0 +1,14 @@
+{
+  "name": "SoulPet",
+  "short_name": "SoulPet",
+  "description": "Una conciencia que nace contigo",
+  "theme_color": "#060810",
+  "background_color": "#060810",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
